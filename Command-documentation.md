@@ -1,5 +1,7 @@
 Welcome to the ClearChatBot Wiki!
-### Disclaimer: this list is not fully updated
+### Disclaimer
+This list may not be fully updated.
+
 Use **`cc help`** (may get deleted after April 2022) or check the slash commands by typing `/` and searching for ClearChatBot-commands for an updated command list.
 
 - Updated **Sep 30, 2021**
