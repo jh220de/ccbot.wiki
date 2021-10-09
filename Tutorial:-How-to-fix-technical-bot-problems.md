@@ -1,4 +1,9 @@
 # Error-FAQ
+### A quick tip:
+Check if the problem you face only persists for slash commands:
+
+- Use `cc` instead of `/` and write the command like you normally would (just like a message, the slash command options GUI/interface won't appear) 
+
 ## I can't invite the bot to my server!
 Here's a tutorial: https://github.com/JH220/discord-clearchatbot/wiki/Tutorial:-How-to-use-slash-commands#1-inviting-the-bot
 
@@ -23,7 +28,7 @@ Go to `Server Settings` -> `Members` -> *search the bot* -> and give it a role w
 
 There are a lot of reasons this error message may appear..
 - Check the command's arguments, see https://github.com/JH220/discord-clearchatbot/wiki/Tutorial:-How-to-use-slash-commands#2-using-commands
-- Check the bot's permissions
+- Check the bot's permissions. Especially `Manage Messages` and `Send Messages` are being used.
 
 You may also want to retry, which works the best in most circumstances:
 
@@ -32,4 +37,12 @@ You may also want to retry, which works the best in most circumstances:
 If you're unsure, feel free to contact us! http://jh220.de/cc/help
 
 ## The slash commands don't appear!
-Re-invite the bot. You don't need to kick the bot though.
+### Reported cases
+- https://github.com/JH220/discord-clearchatbot/issues/5#issue-1021669498
+
+### What to do
+- Re-invite the bot. You don't need to kick the bot though.
+- Make sure you have sufficient permissions to use slash commands in the channel.
+- Make sure the invite URL/link you used has a `&scope=applications.commands` at the end.
+
+**
