@@ -1,13 +1,20 @@
 # ClearChatBot Wiki
 
-## Command overview
+## Getting started
+
+### Command overview
 https://github.com/JH220/discord-clearchatbot/wiki/Command-documentation
 
-## How to use commands
+### How to use commands
 https://github.com/JH220/discord-clearchatbot/wiki/Tutorial:-How-to-use-slash-commands
 
-## Fix technical problems/errors
+### Example commands
+https://github.com/JH220/discord-clearchatbot/wiki/Example-commands
+
+## Misc
+
+### Fix technical problems/errors
 https://github.com/JH220/discord-clearchatbot/wiki/Tutorial:-How-to-fix-technical-bot-problems
 
-## Other questions
+### Other questions
 https://github.com/JH220/discord-clearchatbot/wiki/FAQ
