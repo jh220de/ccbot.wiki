@@ -1,8 +1,6 @@
 # Error-FAQ
-### A quick tip:
-Check if the problem you face only persists for slash commands:
-
-- Use `cc` instead of `/` and write the command like you normally would (just like a message, the slash command options GUI/interface won't appear) 
+## :pushpin: Check if the bot is online first!
+If the bot is offline, the commands obviously won't work. In case it is, **contact us on our Discord: https://jh220.de/dc**
 
 ## I can't invite the bot to my server!
 Here's a tutorial: https://github.com/JH220/discord-clearchatbot/wiki/Tutorial:-How-to-use-slash-commands#1-inviting-the-bot
