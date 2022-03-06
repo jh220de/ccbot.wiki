@@ -6,12 +6,13 @@
 ### Disclaimer
 This list may not be fully updated.
 
-Use **`/help`** (may get deleted after April 2022) or check the slash commands by typing `/` and searching for ClearChatBot-commands for an updated command 
+Use **`/help`** or check the slash commands by typing `/` and searching for ClearChatBot-commands for an updated command!
 
 ***
 
 - Updated **Sep 30, 2021** by nsde
 - Updated **Nov 5, 2021** by nsde
+- Updated **Mar 6, 2022** by nsde
 
 # Commands
 ## Main commands
